@@ -1,35 +1,41 @@
-# PIXEL KINGDOMS v0.3 — Vương thành Asteria
+# PIXEL KINGDOMS 1.0 RC4 – Ánh sáng Asteria
 
-Dự án game chiến thuật fantasy pixel 2D nguyên bản, lấy cảm hứng từ các hệ thống công khai của Rise of Kingdoms. Không sử dụng mã nguồn hoặc tài nguyên của Lilith Games.
+Bản nâng cấp thực tế từ RC2. Game fantasy pixel 2D nguyên bản, hỗ trợ màn hình ngang trên laptop và điện thoại. Đây vẫn là bản ứng viên phát hành; không phải bản sao hoàn chỉnh của Rise of Kingdoms.
 
-## Chơi ngay
-1. Giải nén ZIP. Trên Windows nhấn CHOI_OFFLINE.bat hoặc mở index.html bằng Chrome/Edge.
-2. Chọn tên, số Bot và Bắt đầu kỷ nguyên. Chọn Huyền Thoại (MAX) để thử tất cả 8 chỉ huy cấp 100, công trình cấp 25, nghiên cứu cấp 10 và trang bị cấp 10.
-3. Màn hình thành phố: chạm công trình, chọn nâng cấp. Chuyển sang Thế giới để khám phá và thử thách điểm số. Mở Chỉ huy để chọn chính/phụ, nâng cấp, xem hoạt ảnh kỹ năng và trang bị.
-4. Túi đồ có gói tài nguyên, sách XP và đồng hồ tăng tốc. Văn minh chọn một lần, mỗi nền có một lợi thế sản lượng. Sự kiện: hoàn thành 3 chuyến khám phá/thử thách trong một mùa 180 giây, nhận thưởng một lần/mùa. Sương mù chỉ là lớp hiển thị có thể tắt, không phải giới hạn quyền xem.
-5. Bản lưu offline dùng localStorage của trình duyệt, có chuyển đổi cấu trúc v1/v2. Sao lưu thư mục/bản lưu cũ trước; mở ở đường dẫn khác có thể không thấy dữ liệu cũ. Không ghi đè bản lưu cũ nếu chưa sao lưu.
+## Cập nhật GitHub Pages (khuyên dùng)
+1. Xuất bản lưu game hiện tại từ menu nếu có tiến trình cần giữ.
+2. Giải nén ZIP dành riêng cho GitHub Pages. Mở GitHub Desktop, chọn repository `pixel-kingdoms`, chọn Show in Explorer.
+3. Sao chép tất cả file bên trong gói web vào thư mục gốc repository, ghi đè file cũ. Không xóa `.git` hoặc `.gitignore`. Không tải file bản lưu cá nhân lên GitHub.
+4. Summary: `Update Pixel Kingdoms 1.0 RC4`, Commit to main, Push origin.
+5. Kiểm tra workflow mới nhất tại https://github.com/HuuTien-Dev/pixel-kingdoms/actions . Sau dấu tích xanh, mở https://huutien-dev.github.io/pixel-kingdoms/ .
+6. Đóng các tab và cửa sổ PWA cũ, mở lại game khi có Internet. Cache đã đổi tên sang RC4; không xóa dữ liệu trang khi chưa xuất bản lưu.
 
-## LAN
-Cài Node.js 18 trở lên. Mở thư mục bằng VS Code, chạy `node server.js` hoặc CHOI_CUNG_BAN_BE.bat. Truy cập http://localhost:8080, tạo phòng, gửi mã phòng và địa chỉ LAN in trên Terminal cho bạn bè cùng Wi-Fi. Chơi trên trình duyệt điện thoại hoặc máy tính. Không cần npm install. MAX chỉ offline. Phòng tối đa 8 vương quốc (gồm Bot), lưu RAM; không mở cổng ra Internet. Máy chủ chưa có tài khoản bảo mật hoặc lưu phòng lâu dài.
+## Điện thoại
+Android: Chrome > mở link game > dấu ba chấm > Cài đặt ứng dụng / Thêm vào màn hình chính. iPhone: Safari > chia sẻ > Thêm vào màn hình chính. Mở biểu tượng game, tắt khóa xoay màn hình và xoay ngang. Khóa hướng và toàn màn hình tùy trình duyệt. GitHub Pages không cần laptop bật, hỗ trợ Bot và MAX. Chưa hỗ trợ bạn bè khác mạng.
 
-## Mã nguồn
-- engine.js: trạng thái và quy tắc dùng chung, v3.
-- app.js: UI, lưu offline, client LAN.
-- city.js: thành phố pixel, chuyển góc nhìn, khám phá và sương mù.
-- effects.js: hoạt ảnh kỹ năng 8 chỉ huy từ v0.2.
-- style.css, index.html: bố cục responsive.
-- server.js: máy chủ LAN.
-- test.js: `node test.js` để kiểm tra logic.
+## Laptop và LAN
+Gói đầy đủ: mở `index.html` hoặc CHOI_OFFLINE.bat để chơi cục bộ. Để chơi LAN thử nghiệm, cài Node.js (18+) rồi chạy `node server.js`; các thiết bị cùng mạng dùng địa chỉ LAN hiển thị. Không đưa server hiện tại ra Internet công khai. Gói web không chứa server.
+
+## Nội dung mới
+- 4 công trình phụ (kho bảo tồn, thư viện, xưởng chế tác, sảnh liên minh), cấp 1–10; hai vị trí hàng đợi mở rộng. 8 công trình cũ vẫn cấp 25.
+- 3 công nghệ bổ sung: thương mại, văn hóa, chế tác.
+- 8 chỉ huy, 5 kỹ năng mỗi chỉ huy (1 đặc biệt, 4 hỗ trợ), nâng bậc riêng 1–5, sao 1–6, 3 vị trí trang bị 0–5. Hồ sơ MAX có các cấp mới tối đa. Không dùng tiền thật.
+- Bản đồ nhỏ 20x14 và tối đa 20 dấu vị trí. Chọn tab Bản đồ nhỏ trong Mở rộng.
+- Đoàn sprite chuyển động, thanh tiến độ, trình diễn phép thuật tại điểm thử thách trong 4 giây. Kết quả vẫn dựa trên điểm số fantasy, không phải mô hình giao tranh HP thời gian thực.
+- Hội đồng liên minh: quyên góp, cấp hội đồng, danh dự, đổi đồng hồ, thành viên.
+- Cửa hàng đổi vật phẩm bằng đá quý trong game; phần thưởng ngày và mùa, hộp thư lưu 30 thông báo. Ngày/mùa tính bằng thời gian game đang chạy (300/900 giây), không phải ngày lịch thực.
+- Dữ liệu bổ sung được khởi tạo khi mở bản lưu cũ. Nên sao lưu trước khi nâng cấp.
+
+## Kiểm thử
+Chạy `node test.js` và `node test-expansion.js`. Kiểm thử giao diện Chromium 1366x768 và 844x390 bằng HTML/CSS/JS nội tuyến và localStorage giả lập vì điều hướng file:// bị môi trường chặn. Chưa kiểm thử cài PWA trên máy thật hoặc cảm ứng vật lý.
 
 ## Giới hạn
-Bản prototype mở rộng, không phải bản sao đầy đủ Rise of Kingdoms. Các chuyến thử thách được tính theo điểm fantasy, chưa có giao tranh RTS theo thanh HP; không có KvK, rally, hệ thống bang hội đầy đủ, thiên phú phân nhánh, cấp quân T1–T5 hay ứng dụng native. Thành phố và bản đồ thế giới là hai màn hình chuyển qua nút, chưa zoom liền mạch. 8 công trình, 8 chỉ huy, 4 nền văn minh hư cấu, 280 ô bản đồ. Chưa có hiệu ứng skill mới so với v0.2. Kiểm thử UI bằng Chromium với HTML/CSS/JS nội tuyến, do môi trường chặn URL localhost trong trình duyệt; không xác nhận tải trang trực tiếp trên thiết bị thật. Không đưa máy chủ ra Internet.
+Bản đồ vẫn 280 ô, 8 chỉ huy, 4 nền văn minh, chưa có đăng nhập trực tuyến, đồng bộ cloud, multiplayer Internet, mùa liên vương quốc hay toàn bộ chức năng của game thương mại. Đây là bản phát triển tiếp theo, không xác nhận tương đương 100% bản cập nhật của Rise of Kingdoms. Tất cả hình ảnh và hiệu ứng game được tạo bằng mã nguồn, không sử dụng tài nguyên bản quyền game gốc.
 
-## v0.4 — Trải nghiệm đa thiết bị
-- Thu phóng bản đồ 100–300%, cuộn ngang/dọc, nút về trung tâm. Nút cảm ứng lớn, thanh tab cuộn ngang trên màn hình nhỏ.
-- Thư viện nhật ký (40 mục gần nhất) và bộ sưu tập danh hiệu chỉ huy ở các cấp 10/25/50/75/100.
-- Menu > Xuất bản lưu: tải JSON offline. Chuyển file sang thiết bị khác, mở game > Nhập bản lưu. Xác nhận thay thế bản lưu cũ. Không dùng bản lưu offline cho phòng LAN.
-- Phòng LAN lưu vào `rooms.local.json` mỗi 10 giây và khi có hành động hoặc tắt máy chủ bình thường. Giữ file này riêng tư vì chứa mã phiên. Menu > Tiếp tục phòng LAN trên cùng trình duyệt và cùng địa chỉ máy chủ. Nếu xóa dữ liệu trình duyệt, phiên có thể mất. Không có tài khoản đăng nhập đồng bộ đám mây.
-- Laptop: mở `index.html` hoặc `CHOI_OFFLINE.bat` để chơi solo. Muốn chơi qua điện thoại, cài Node.js 18+ trên laptop, chạy `CHOI_CUNG_BAN_BE.bat` hoặc `node server.js`. Cùng Wi-Fi, mở địa chỉ LAN hiển thị ở terminal trên Safari/Chrome. Chỉ cho phép truy cập mạng riêng khi Windows Firewall hỏi. Giữ laptop bật. Có thể tạo phòng hoặc chọn solo ngay trên điện thoại. Không cần XAMPP.
-- PWA: có manifest, icon, service worker. Trên localhost hoặc hosting HTTPS tương thích, mở game một lần online để cache tài nguyên; có thể dùng chức năng cài/thêm màn hình chính nếu trình duyệt hỗ trợ. HTTP qua IP LAN thường không hỗ trợ service worker, nên không hứa chạy offline khi laptop tắt. Chưa đóng gói APK/IPA. Chưa kiểm thử trên iOS/Android vật lý.
-- Không mở cổng router hay đưa máy chủ LAN hiện tại ra Internet. Chưa có xác thực tài khoản hoặc bảo mật triển khai công khai.
-- Kiểm thử: node test.js (logic cũ); Chromium 1366×768, 390×844 (MAX, chuyển bản đồ, zoom, bộ sưu tập, kỹ năng, nhật ký, không tràn ngang); kiểm thử 2 phiên LAN sau khởi động lại máy chủ. PWA cache và chuyển file lưu trên thiết bị thật chưa xác nhận.
+## RC4 — Ánh sáng Asteria
+- `spectacle.js`: 8 thiết kế chỉ huy với áo choàng, trang trí, vương miện riêng; chuyển động đứng chờ, cử chỉ trình diễn và tinh thể nổi.
+- 3 sprite nhóm nhân vật khác nhau, chuyển động bước chân, bóng đổ, bụi đường và cờ bay. Cả hai chỉ huy xuất hiện cùng đoàn.
+- 8 hiệu ứng nguyên tố được vẽ lại: cánh phượng hoàng ánh sáng, tinh thể băng, thiên hà, nhật quang, hoa, gió, nguyệt thực và hổ phách. Có nhiều lớp vòng sáng và hạt pixel.
+- Giữ hệ thống điểm thử thách fantasy RC3, không thêm cơ chế giao tranh HP. Hiệu ứng không có hình ảnh thương tích.
+- Giới hạn số sprite và nhịp vẽ khoảng 30 FPS cho lớp đoàn di chuyển, hỗ trợ tùy chọn giảm chuyển động. Không phải FPS đo được trên điện thoại.
+- Kiểm thử lại `node test.js`, `node test-expansion.js`, cú pháp JS và Chromium hai kích thước bằng mã nội tuyến. Chưa kiểm thử PWA thật hay LAN sau nâng cấp.
